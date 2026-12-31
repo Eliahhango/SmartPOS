@@ -1,7 +1,11 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000/api',
+  baseURL:
+    process.env.NEXT_PUBLIC_API_URL ||
+    (process.env.NODE_ENV === 'production'
+      ? 'https://smartpos-backend-production-acaf1bb4.up.railway.app/api'
+      : 'http://localhost:5000/api'),
   headers: { 'Content-Type': 'application/json' }
 });
 

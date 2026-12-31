@@ -5,7 +5,7 @@ Comprehensive instructions for deploying the SmartPOS system from scratch to pro
 | Service | Platform | URL |
 |---------|----------|-----|
 | **Frontend** (Next.js) | Vercel | `https://smart-pos-plum.vercel.app` |
-| **Backend** (Express API) | Railway | `https://smartpos-production-958c.up.railway.app` |
+| **Backend** (Express API) | Railway | `https://smartpos-backend-production-acaf1bb4.up.railway.app` |
 
 ---
 
