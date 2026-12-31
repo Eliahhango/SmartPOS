@@ -177,7 +177,7 @@ export default function ReportsPage() {
                 ? 'bg-slate-800 text-white shadow-sm'
                 : 'text-slate-500 hover:text-slate-800 font-semibold'
             }`}>
-            {t === 'cash-flow' ? 'Cash Flow' : t === 'dead-stock' ? 'Dead Stock' : t === 'category-sales' ? 'Category Sales' : t === 'category-sales2' ? '' : t.replace('-', ' ')}
+            {t === 'cash-flow' ? 'Cash Flow' : t === 'dead-stock' ? 'Dead Stock' : t === 'categories' ? 'Category Sales' : t.replace('-', ' ')}
           </button>
         ))}
       </div>
